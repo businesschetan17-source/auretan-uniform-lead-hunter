@@ -1,1 +1,5 @@
-streamlit>=1.32\npandas>=2.0\nrequests>=2.31\nddgs>=9.0\n
+
+streamlit>=1.32
+pandas>=2.0
+requests>=2.31
+ddgs>=9.0
